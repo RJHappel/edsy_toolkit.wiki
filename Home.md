@@ -12,7 +12,10 @@ Toolkit of helpful resources for Environmental Data Science at Yale (EDSY) stude
 
 [Ocean Jobs Board](https://soaoceanjobs.softr.app/?utm_source=Sustainable+Ocean+Alliance) - job postings curated by Sustainable Ocean Alliance
 
-[
+[Tech Jobs for Good](https://techjobsforgood.com/) - job board tailored to social good and environmental organizations
+
+[Nature Tech Jobs](https://naturetech.io/) - technical & engineering roles in organizations focused on environmental issues
+
 **General Introduction to Data Science & Data Visualization**
 
 [IBM Cognitive Class](https://cognitiveclass.ai/learn) - self-paced certification classes on the basics of data science, blockchain, and much more
@@ -22,6 +25,10 @@ Toolkit of helpful resources for Environmental Data Science at Yale (EDSY) stude
 **Data Sources**
 
 [Data Commons](https://blog.google/outreach-initiatives/sustainability/data-commons-sustainability/) - central repository for crop, climate, and other environmental data; an initiative led by Google
+
+[CITES Wildlife TradeView](https://tradeview.cites.org/) - data on the global wildlife trade from CITES
+
+[Native Land Information System](https://nativeland.info/) - learning resources, data, and more to help defend Indigenous land
 
 **Remote Sensing**
 
