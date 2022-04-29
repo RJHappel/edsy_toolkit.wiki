@@ -8,6 +8,8 @@ Toolkit of helpful resources for Environmental Data Science at Yale (EDSY) stude
 
 [WildLabs](https://www.wildlabs.net/) - an online forum of resources, tutorials, job postings and more in conservation tech
 
+[UN Technology Bank for Least Developed Countries](https://www.un.org/technologybank/)- a global organization dedicated to STEM for sustainable development 
+
 [Zintellect](https://www.zintellect.com/Catalog) - internships, job postings, fellowships and more
 
 [Ocean Jobs Board](https://soaoceanjobs.softr.app/?utm_source=Sustainable+Ocean+Alliance) - job postings curated by Sustainable Ocean Alliance
@@ -43,6 +45,10 @@ Toolkit of helpful resources for Environmental Data Science at Yale (EDSY) stude
 [Conservation Training](https://www.conservationtraining.org/) - virtual workshops on remote sensing to [study coral reefs](https://www.conservationtraining.org/enrol/index.php?id=950) and other topics
 
 **Artificial Intelligence & Machine Learning**
+
+[Wild Me](https://www.wildme.org/#/) - innovative machine learning platform to ID animals based on image data
+
+[AI for Earth](https://www.microsoft.com/en-us/ai/ai-for-earth) - Microsoft initiative in support of environmental work globally
 
 [AI for Good](https://aiforgood.itu.int/) - virtual forum and speaker series on AI for climate research & many other topics
 
